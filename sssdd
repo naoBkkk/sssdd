@@ -1,0 +1,476 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+]=]
+
+	-- Instances: 42 | Scripts: 2 | Modules: 0 | Tags: 0
+	local G2L = {};
+
+	-- StarterGui.ScreenGui
+	G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+	G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+	-- StarterGui.ScreenGui.Frame
+	G2L["2"] = Instance.new("Frame", G2L["1"]);
+	G2L["2"]["BorderSizePixel"] = 0;
+	G2L["2"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["2"]["Size"] = UDim2.new(0.0001, 0, 0.0001, 0);
+	G2L["2"]["Position"] = UDim2.new(0.06962, 0, -0.0154, 0);
+	G2L["2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI
+	G2L["3"] = Instance.new("Frame", G2L["2"]);
+	G2L["3"]["BorderSizePixel"] = 0;
+	G2L["3"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["3"]["Size"] = UDim2.new(0, 336, 0, 13);
+	G2L["3"]["Position"] = UDim2.new(3210.66943, 0, 4377.71729, 0);
+	G2L["3"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["3"]["Name"] = [[FE WALTER GUI]];
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.ImageLabel
+	G2L["4"] = Instance.new("ImageLabel", G2L["3"]);
+	G2L["4"]["BorderSizePixel"] = 0;
+	G2L["4"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+	-- [ERROR] cannot convert ImageContent, please report to "https://github.com/uniquadev/GuiToLuaConverter/issues"
+	G2L["4"]["Image"] = [[rbxassetid://121558094503522]];
+	G2L["4"]["Size"] = UDim2.new(0, 336, 0, 157);
+	G2L["4"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["4"]["BackgroundTransparency"] = 1;
+	G2L["4"]["Position"] = UDim2.new(0, 0, 1, 0);
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton
+	G2L["5"] = Instance.new("TextButton", G2L["3"]);
+	G2L["5"]["TextWrapped"] = true;
+	G2L["5"]["TextStrokeTransparency"] = 0.87;
+	G2L["5"]["BorderSizePixel"] = 0;
+	G2L["5"]["TextStrokeColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["5"]["TextSize"] = 14;
+	G2L["5"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["5"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["5"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+	G2L["5"]["Size"] = UDim2.new(0, 110, 0, 26);
+	G2L["5"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["5"]["Text"] = [[WALTER DECAL SPAM]];
+	G2L["5"]["Position"] = UDim2.new(0.04617, 0, 1.81382, 0);
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.Script
+	G2L["6"] = Instance.new("Script", G2L["5"]);
+
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.UIGradient
+	G2L["7"] = Instance.new("UIGradient", G2L["5"]);
+	G2L["7"]["Rotation"] = -90;
+	G2L["7"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(80, 80, 80)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton
+	G2L["8"] = Instance.new("TextButton", G2L["3"]);
+	G2L["8"]["TextWrapped"] = true;
+	G2L["8"]["TextStrokeTransparency"] = 0.87;
+	G2L["8"]["BorderSizePixel"] = 0;
+	G2L["8"]["TextStrokeColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["8"]["TextSize"] = 14;
+	G2L["8"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["8"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["8"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+	G2L["8"]["Size"] = UDim2.new(0, 88, 0, 26);
+	G2L["8"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["8"]["Text"] = [[WALTER SKYBOX]];
+	G2L["8"]["Position"] = UDim2.new(0.37555, 0, 1.81382, 0);
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.Script
+	G2L["9"] = Instance.new("Script", G2L["8"]);
+
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.UIGradient
+	G2L["a"] = Instance.new("UIGradient", G2L["8"]);
+	G2L["a"]["Rotation"] = -90;
+	G2L["a"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(80, 80, 80)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton
+	G2L["b"] = Instance.new("TextButton", G2L["3"]);
+	G2L["b"]["TextWrapped"] = true;
+	G2L["b"]["TextStrokeTransparency"] = 0.87;
+	G2L["b"]["BorderSizePixel"] = 0;
+	G2L["b"]["TextStrokeColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["b"]["TextSize"] = 14;
+	G2L["b"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["b"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+	G2L["b"]["Size"] = UDim2.new(0, 105, 0, 26);
+	G2L["b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["b"]["Text"] = [[WALTER PARTICLES]];
+	G2L["b"]["Position"] = UDim2.new(0.63552, 0, 1.81382, 0);
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.Script
+	G2L["c"] = Instance.new("Script", G2L["b"]);
+
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.UIGradient
+	G2L["d"] = Instance.new("UIGradient", G2L["b"]);
+	G2L["d"]["Rotation"] = -90;
+	G2L["d"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(80, 80, 80)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton
+	G2L["e"] = Instance.new("TextButton", G2L["3"]);
+	G2L["e"]["TextWrapped"] = true;
+	G2L["e"]["TextStrokeTransparency"] = 0.87;
+	G2L["e"]["BorderSizePixel"] = 0;
+	G2L["e"]["TextStrokeColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["e"]["TextSize"] = 14;
+	G2L["e"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["e"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["e"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+	G2L["e"]["Size"] = UDim2.new(0, 110, 0, 26);
+	G2L["e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["e"]["Text"] = [[LOGO DECAL SPAM]];
+	G2L["e"]["Position"] = UDim2.new(0.04617, 0, 4.25478, 0);
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.Script
+	G2L["f"] = Instance.new("Script", G2L["e"]);
+
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.UIGradient
+	G2L["10"] = Instance.new("UIGradient", G2L["e"]);
+	G2L["10"]["Rotation"] = -90;
+	G2L["10"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(80, 80, 80)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton
+	G2L["11"] = Instance.new("TextButton", G2L["3"]);
+	G2L["11"]["TextWrapped"] = true;
+	G2L["11"]["TextStrokeTransparency"] = 0.87;
+	G2L["11"]["BorderSizePixel"] = 0;
+	G2L["11"]["TextStrokeColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["11"]["TextSize"] = 14;
+	G2L["11"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["11"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["11"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+	G2L["11"]["Size"] = UDim2.new(0, 88, 0, 26);
+	G2L["11"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["11"]["Text"] = [[LOGO SKYBOX]];
+	G2L["11"]["Position"] = UDim2.new(0.37555, 0, 4.25478, 0);
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.Script
+	G2L["12"] = Instance.new("Script", G2L["11"]);
+
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.UIGradient
+	G2L["13"] = Instance.new("UIGradient", G2L["11"]);
+	G2L["13"]["Rotation"] = -90;
+	G2L["13"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(80, 80, 80)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton
+	G2L["14"] = Instance.new("TextButton", G2L["3"]);
+	G2L["14"]["TextWrapped"] = true;
+	G2L["14"]["TextStrokeTransparency"] = 0.87;
+	G2L["14"]["BorderSizePixel"] = 0;
+	G2L["14"]["TextStrokeColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["14"]["TextSize"] = 14;
+	G2L["14"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["14"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["14"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+	G2L["14"]["Size"] = UDim2.new(0, 105, 0, 26);
+	G2L["14"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["14"]["Text"] = [[LOGO PARTICLES]];
+	G2L["14"]["Position"] = UDim2.new(0.63552, 0, 4.25478, 0);
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.Script
+	G2L["15"] = Instance.new("Script", G2L["14"]);
+
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.UIGradient
+	G2L["16"] = Instance.new("UIGradient", G2L["14"]);
+	G2L["16"]["Rotation"] = -90;
+	G2L["16"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(80, 80, 80)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton
+	G2L["17"] = Instance.new("TextButton", G2L["3"]);
+	G2L["17"]["TextWrapped"] = true;
+	G2L["17"]["TextStrokeTransparency"] = 0.87;
+	G2L["17"]["BorderSizePixel"] = 0;
+	G2L["17"]["TextStrokeColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["17"]["TextSize"] = 14;
+	G2L["17"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["17"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["17"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+	G2L["17"]["Size"] = UDim2.new(0, 110, 0, 26);
+	G2L["17"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["17"]["Text"] = [[JESSE DECAL SPAM]];
+	G2L["17"]["Position"] = UDim2.new(0.04617, 0, 7.17001, 0);
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.Script
+	G2L["18"] = Instance.new("Script", G2L["17"]);
+
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.UIGradient
+	G2L["19"] = Instance.new("UIGradient", G2L["17"]);
+	G2L["19"]["Rotation"] = -90;
+	G2L["19"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(80, 80, 80)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton
+	G2L["1a"] = Instance.new("TextButton", G2L["3"]);
+	G2L["1a"]["TextWrapped"] = true;
+	G2L["1a"]["TextStrokeTransparency"] = 0.87;
+	G2L["1a"]["BorderSizePixel"] = 0;
+	G2L["1a"]["TextStrokeColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["1a"]["TextSize"] = 14;
+	G2L["1a"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["1a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["1a"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+	G2L["1a"]["Size"] = UDim2.new(0, 88, 0, 26);
+	G2L["1a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["1a"]["Text"] = [[JESSE SKYBOX]];
+	G2L["1a"]["Position"] = UDim2.new(0.37555, 0, 7.17001, 0);
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.Script
+	G2L["1b"] = Instance.new("Script", G2L["1a"]);
+
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.UIGradient
+	G2L["1c"] = Instance.new("UIGradient", G2L["1a"]);
+	G2L["1c"]["Rotation"] = -90;
+	G2L["1c"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(80, 80, 80)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton
+	G2L["1d"] = Instance.new("TextButton", G2L["3"]);
+	G2L["1d"]["TextWrapped"] = true;
+	G2L["1d"]["TextStrokeTransparency"] = 0.87;
+	G2L["1d"]["BorderSizePixel"] = 0;
+	G2L["1d"]["TextStrokeColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["1d"]["TextSize"] = 14;
+	G2L["1d"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["1d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["1d"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+	G2L["1d"]["Size"] = UDim2.new(0, 105, 0, 26);
+	G2L["1d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["1d"]["Text"] = [[JESSE PARTICLES]];
+	G2L["1d"]["Position"] = UDim2.new(0.63552, 0, 7.17001, 0);
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.Script
+	G2L["1e"] = Instance.new("Script", G2L["1d"]);
+
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.UIGradient
+	G2L["1f"] = Instance.new("UIGradient", G2L["1d"]);
+	G2L["1f"]["Rotation"] = -90;
+	G2L["1f"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(80, 80, 80)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton
+	G2L["20"] = Instance.new("TextButton", G2L["3"]);
+	G2L["20"]["TextWrapped"] = true;
+	G2L["20"]["TextStrokeTransparency"] = 0.87;
+	G2L["20"]["BorderSizePixel"] = 0;
+	G2L["20"]["TextStrokeColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["20"]["TextSize"] = 14;
+	G2L["20"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["20"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["20"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+	G2L["20"]["Size"] = UDim2.new(0, 110, 0, 26);
+	G2L["20"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["20"]["Text"] = [[BYPASSED WALT]];
+	G2L["20"]["Position"] = UDim2.new(0.04617, 0, 10.1171, 0);
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.UIGradient
+	G2L["21"] = Instance.new("UIGradient", G2L["20"]);
+	G2L["21"]["Rotation"] = -90;
+	G2L["21"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(80, 80, 80)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.Script
+	G2L["22"] = Instance.new("Script", G2L["20"]);
+
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton
+	G2L["23"] = Instance.new("TextButton", G2L["3"]);
+	G2L["23"]["TextWrapped"] = true;
+	G2L["23"]["TextStrokeTransparency"] = 0.87;
+	G2L["23"]["BorderSizePixel"] = 0;
+	G2L["23"]["TextStrokeColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["23"]["TextSize"] = 14;
+	G2L["23"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["23"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["23"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+	G2L["23"]["Size"] = UDim2.new(0, 88, 0, 26);
+	G2L["23"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["23"]["Text"] = [[WALTER SKYBOX]];
+	G2L["23"]["Position"] = UDim2.new(0.37555, 0, 10.1171, 0);
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.UIGradient
+	G2L["24"] = Instance.new("UIGradient", G2L["23"]);
+	G2L["24"]["Rotation"] = -90;
+	G2L["24"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(80, 80, 80)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.Script
+	G2L["25"] = Instance.new("Script", G2L["23"]);
+
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton
+	G2L["26"] = Instance.new("TextButton", G2L["3"]);
+	G2L["26"]["TextWrapped"] = true;
+	G2L["26"]["TextStrokeTransparency"] = 0.87;
+	G2L["26"]["BorderSizePixel"] = 0;
+	G2L["26"]["TextStrokeColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["26"]["TextSize"] = 14;
+	G2L["26"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["26"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+	G2L["26"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+	G2L["26"]["Size"] = UDim2.new(0, 105, 0, 26);
+	G2L["26"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+	G2L["26"]["Text"] = [[WALTER HATES N]];
+	G2L["26"]["Position"] = UDim2.new(0.63552, 0, 10.1171, 0);
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.UIGradient
+	G2L["27"] = Instance.new("UIGradient", G2L["26"]);
+	G2L["27"]["Rotation"] = -90;
+	G2L["27"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(80, 80, 80)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.TextButton.Script
+	G2L["28"] = Instance.new("Script", G2L["26"]);
+
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.LocalScript
+	G2L["29"] = Instance.new("LocalScript", G2L["3"]);
+
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.LocalScript
+	G2L["2a"] = Instance.new("LocalScript", G2L["3"]);
+
+
+
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.LocalScript
+	local function C_29()
+		local script = G2L["29"];
+		-- LocalScript inside the Frame
+		local frame = script.Parent
+		local TweenService = game:GetService("TweenService")
+
+		-- Save the final properties so they never get lost
+		local finalSize = frame.Size
+		local finalPosition = frame.Position
+		local finalTransparency = frame.BackgroundTransparency
+
+		-- Initial setup for animation
+		frame.Visible = true
+		frame.Size = UDim2.new(0, 0, 0, 0)        -- start tiny
+		frame.Position = finalPosition             -- keep in place
+		frame.AnchorPoint = Vector2.new(0.5, 0.5) -- center pivot
+		frame.BackgroundTransparency = 1           -- fully transparent
+
+		-- Tween info
+		local tweenInfo = TweenInfo.new(
+			0.6,                     -- animation duration
+			Enum.EasingStyle.Back,    -- bouncy effect
+			Enum.EasingDirection.Out
+		)
+
+		-- Goal properties for tween
+		local goal = {
+			Size = finalSize,               -- final size
+			BackgroundTransparency = finalTransparency -- final transparency
+		}
+
+		-- Create and play the tween
+		local tween = TweenService:Create(frame, tweenInfo, goal)
+		tween:Play()
+
+	end;
+	task.spawn(C_29);
+	-- StarterGui.ScreenGui.Frame.FE WALTER GUI.LocalScript
+	local function C_2a()
+		local script = G2L["2a"];
+		-- LocalScript inside the Frame you want to drag
+		local frame = script.Parent
+		local UserInputService = game:GetService("UserInputService")
+		local RunService = game:GetService("RunService")
+
+		-- Settings
+		local smoothness = 0.10 -- lower = smoother, higher = snappier
+
+		-- Internal values
+		local dragging = false
+		local dragStart
+		local startPos
+		local targetPos = frame.Position
+
+		-- When mouse pressed on frame
+		frame.InputBegan:Connect(function(input)
+			if input.UserInputType == Enum.UserInputType.MouseButton1 then
+				dragging = true
+				dragStart = input.Position
+				startPos = frame.Position
+				input.Changed:Connect(function()
+					if input.UserInputState == Enum.UserInputState.End then
+						dragging = false
+					end
+				end)
+			end
+		end)
+
+		-- Update target position while dragging
+		UserInputService.InputChanged:Connect(function(input)
+			if dragging and input.UserInputType == Enum.UserInputType.MouseMovement then
+				local delta = input.Position - dragStart
+				targetPos = UDim2.new(
+					startPos.X.Scale, startPos.X.Offset + delta.X,
+					startPos.Y.Scale, startPos.Y.Offset + delta.Y
+				)
+			end
+		end)
+
+		-- Smoothly move frame
+		RunService.RenderStepped:Connect(function()
+			frame.Position = UDim2.new(
+				frame.Position.X.Scale,
+				frame.Position.X.Offset + (targetPos.X.Offset - frame.Position.X.Offset) * smoothness,
+				frame.Position.Y.Scale,
+				frame.Position.Y.Offset + (targetPos.Y.Offset - frame.Position.Y.Offset) * smoothness
+			)
+		end)
+
+	end;
+	task.spawn(C_2a);
+
+	return G2L["1"], require;
